@@ -9,7 +9,7 @@ Spring Boot로 API를 만들고, AWS와 Docker로 직접 배포·운영해 본 �
 
 | 프로젝트 | 설명 | 역할 |
 |---|---|---|
-| [KoreaTripLog](https://github.com/KoreanTripLog/triplog-backend) | 국내 여행 기록·공유 서비스 | 개인 프로젝트 · 기획, 백엔드, AWS 인프라, CI/CD |
+| [KoreaTripLog](https://github.com/KoreanTripLog/triplog-backend) | 국내 여행 기록·공유 서비스 | 개인 프로젝트 · 기획, 백엔드, AWS 인프라, CI/CD, AI를 활용한 프론트 |
 | [모두의 플리](https://github.com/jisung403/mopl-backend) | 콘텐츠 큐레이션 · 실시간 같이 보기 | 5인 팀 · 리뷰/플레이리스트 API, Redis 시청 세션, 모니터링 구성 |
 | [덕후감](https://github.com/jisung403/deokhugam-backend) | 독서 리뷰 커뮤니티 | 5인 팀 · 팀장, 도서/댓글 API, Naver·OCR API 연동, S3 저장 |
 
